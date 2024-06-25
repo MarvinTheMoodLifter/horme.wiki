@@ -1,6 +1,6 @@
-# 🧪 Brewing...
+# 🧪 Upcoming Features
 
-Welcome to the **Brewing** section of the Horme project! Here you will find the upcoming features and enhancements that are currently in development or planned for future releases. <br>
+Welcome to the **Upcoming Features** section of the Horme project! Here you will find the upcoming features and enhancements that are currently in development or planned for future releases. <br>
 Stay tuned for updates on any new improvements and functionalities!
 
 ## Planned Features and Enhancements
