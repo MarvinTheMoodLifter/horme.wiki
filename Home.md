@@ -12,7 +12,7 @@ Below you will find links to various sections that will help you get started, un
 *[Configuration](https://github.com/MarvinTheMoodLifter/horme/wiki/Configuration)* <br>
 *[FAQ](https://github.com/MarvinTheMoodLifter/horme/wiki/FAQ)* <br>
 *[Contributing](https://github.com/MarvinTheMoodLifter/horme/wiki/Contributing)* <br>
-*[Brewing](https://github.com/MarvinTheMoodLifter/horme/wiki/Brewing)* <br>
+*[Upcoming](https://github.com/MarvinTheMoodLifter/horme/wiki/Upcoming)* <br>
 💠
 
 ---
