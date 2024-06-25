@@ -8,12 +8,12 @@ Below you will find links to various sections that will help you get started, un
 
 ---
 
-💠 [Installation](https://github.com/your-repo/wiki/Installation) <br>
-💠 [Quick Start Guide](https://github.com/your-repo/wiki/Quick-Start-Guide) <br>
-💠 [Configuration](https://github.com/your-repo/wiki/Configuration) <br>
-💠 [FAQ](https://github.com/your-repo/wiki/FAQ) <br>
-💠 [Contributing](https://github.com/your-repo/wiki/Contributing) <br>
-💠 [Brewing](https://github.com/your-repo/wiki/Brewing) <br>
+💠 [Installation](https://github.com/MarvinTheMoodLifter/horme/wiki/Installation) <br>
+💠 [Quick Start Guide](https://github.com/MarvinTheMoodLifter/horme/wiki/Quick-Start-Guide) <br>
+💠 [Configuration](https://github.com/MarvinTheMoodLifter/horme/wiki/Configuration) <br>
+💠 [FAQ](https://github.com/MarvinTheMoodLifter/horme/wiki/FAQ) <br>
+💠 [Contributing](https://github.com/MarvinTheMoodLifter/horme/wiki/Contributing) <br>
+💠 [Brewing](https://github.com/MarvinTheMoodLifter/horme/wiki/Brewing) <br>
 
 ---
 
