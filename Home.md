@@ -1,5 +1,5 @@
 <div align="center">
-<h1> ![](https://github.com/MarvinTheMoodLifter/horme/blob/main/assets/horme-wiki.png)
+![](https://github.com/MarvinTheMoodLifter/horme/blob/main/assets/horme-wiki.png)
 
 Welcome to the Horme project wiki! This is the central hub for all documentation related to the project.<br>
 Below you will find links to various sections that will help you get started, understand the features, and contribute to the project.
