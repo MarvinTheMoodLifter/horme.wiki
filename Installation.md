@@ -12,7 +12,6 @@ Before you begin, make sure you have the following prerequisites:
 > **Rust**: Horme is built using the Rust programming language, so you need to have Rust installed on your system. Follow the [official guide](https://www.rust-lang.org/tools/install) to install the Rust toolchain.
 
 ## 📜 Step-by-Step instructions
-1. Clone the Repository
 
 First, clone the Horme repository from GitHub. Open your terminal and run the following command:
 
@@ -20,15 +19,11 @@ First, clone the Horme repository from GitHub. Open your terminal and run the fo
 git clone https://github.com/MarvinTheMoodLifter/horme.git
 ```
 
-2. Navigate to the Project Directory
-
 Navigate to the directory where you cloned the repository:
 
 ```bash
 cd horme
 ```
-
-3. Build the Project
 
 Run the following command to build Horme in release mode:
 
@@ -36,13 +31,8 @@ Run the following command to build Horme in release mode:
 cargo build --release
 ```
 
-This will compile the project and create an executable binary.
-
-4. Locate the Executable Binary
-
+This will compile the project and create an executable binary.<br>
 Once the build process is complete, you can find the executable binary in the target/release directory.
-
-5. Run the Application
 
 To run the application, execute the binary from the terminal:
 
@@ -50,7 +40,7 @@ To run the application, execute the binary from the terminal:
 ./target/release/horme
 ```
 
-You should now see the Horme command-line interface, ready to help you manage your tasks.
+You should now see the Horme tui with all your tasks.
 
 ## Troubleshooting
 
