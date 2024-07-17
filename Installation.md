@@ -2,11 +2,14 @@
 
 Follow the steps below to get Horme up and running on your system.
 
+## Building
+
 ### Prerequisites
 
 Before you begin, make sure you have the following prerequisites:
 
-- **Rust**: Horme is built using the Rust programming language, so you need to have Rust installed on your system. Follow the [official guide](https://www.rust-lang.org/tools/install) to install the Rust toolchain.
+> [!NOTE]
+> **Rust**: Horme is built using the Rust programming language, so you need to have Rust installed on your system. Follow the [official guide](https://www.rust-lang.org/tools/install) to install the Rust toolchain.
 
 ## 📜 Step-by-Step instructions
 1. Clone the Repository
