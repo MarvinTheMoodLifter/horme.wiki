@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/MarvinTheMoodLifter/horme/blob/main/assets/horme-wiki.png">
+<img src="https://github.com/MarvinTheMoodLifter/horme/blob/main/assets/horme-wiki.png" width="300px">
 
 
 
