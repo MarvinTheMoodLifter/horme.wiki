@@ -31,8 +31,4 @@ All tasks in Horme are stored in a simple *markdown file*. This ensures your dat
 
 For those who prefer keyboard shortcuts, Horme offers an interface with Vim keybindings, making it easy for users familiar with Vim to navigate and manage their tasks quickly.
 
-<h2> 🪢 Community and Support
-
-If you have any questions, suggestions, or issues, feel free to open an issue on our [GitHub repository](https://github.com/your-repo) or join the discussion in our community forums.
-
 </div>
